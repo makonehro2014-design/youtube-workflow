@@ -1,0 +1,77 @@
+{
+  "title": "The Lighthouse Keeper's Final Log",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "music_volume": 0.12,
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-25%",
+  "gap": 15,
+  "atempo": 1.0,
+  "scenes": [
+    {
+      "id": "hook",
+      "emoji": "\ud83d\udcd6",
+      "label": "The Logbook",
+      "text": "For 40 years, one man wrote in this lighthouse logbook every single night. Then he vanished. But here's the part nobody can explain: the log kept being written \u2014 in his handwriting \u2014 for eleven more years.",
+      "bg": "#0d1b2a",
+      "accent": "#f4a226"
+    },
+    {
+      "id": "s1",
+      "emoji": "\u26f5",
+      "label": "The Discovery",
+      "text": "In the autumn of 1912, a supply boat arrived at a small island off the northern coast, carrying food, lamp oil, and letters for the lighthouse keeper, Thomas Bell. But when the crew tied up at the dock, nobody came to meet them. The lighthouse door was unlocked. A chair was pulled away from the desk, as if someone had stood up in a hurry. And on the desk, open to the latest page, was the keeper's logbook. The entry for that night was already written \u2014 even though it was still morning. Thomas Bell was never seen again.",
+      "bg": "#10233f",
+      "accent": "#2ec4b6"
+    },
+    {
+      "id": "s2",
+      "emoji": "\ud83d\udd26",
+      "label": "Forty Years of Routine",
+      "text": "To understand why this story still haunts people, you have to understand the man. Thomas Bell had kept that light for forty years. Forty years of climbing the same one hundred and forty steps. Forty years of trimming the wick, winding the clockwork, and writing the same three lines: weather, visibility, and the ships he had guided safely past the rocks. The logbook was not poetry. It was the most boring document you can imagine \u2014 until the day it stopped being boring. Because on the day he vanished, the entry was complete. Wind, visibility, shipping traffic \u2014 all of it, written in Bell's careful hand. Except there was one extra line, at the bottom, that had never appeared in forty years of entries: \"It is not the sea tonight.\"",
+      "bg": "#0d1b2a",
+      "accent": "#f4a226"
+    },
+    {
+      "id": "s2b",
+      "emoji": "\ud83d\udcc4",
+      "label": "The Impossible Pages",
+      "text": "The authorities searched the island: the tower, the storehouse, the cliffs. They found nothing \u2014 no body, no boat, no footprints in the fresh rain. And then, that evening, something impossible happened. The logbook, which had been locked in a drawer, was open on the desk. A new entry had been added, in Bell's handwriting: \"Fog. Low visibility. No ships.\" The Coast Guard sent men back every month for years. Every month, the book had been written in. Eleven years of entries \u2014 from a dead man. The handwriting never aged. The ink never faded. And every entry ended the same way, in that line that was never in the first forty years: \"It is not the sea tonight.\"",
+      "bg": "#10233f",
+      "accent": "#2ec4b6"
+    },
+    {
+      "id": "s3",
+      "emoji": "\ud83c\udf0a",
+      "label": "Under the Water",
+      "text": "Folklorists have spent a century arguing about those five words. The fishermen from the mainland village had their own theory. They said that before Bell's lighthouse was built, there was another light on that island \u2014 an older one, put down in the water rather than up in the tower, to guide ships through a channel that later maps erased. They said the keeper before Bell never left either. And they said the sea doesn't want company down there. When the logbook was finally transferred to the coastal archive in 1923, the last page contained a single sentence, written the night before it was moved: \"Someone is still on the stairs.\"",
+      "bg": "#0d1b2a",
+      "accent": "#f4a226"
+    },
+    {
+      "id": "s4",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "label": "The Archive Today",
+      "text": "Today, the book sits behind glass. The lighthouse is automated now \u2014 no keeper, no stairs to climb, just a solar lamp that blinks on its own schedule. Researchers have tested the ink, the paper, the handwriting. The conclusions are always the same: the later entries are authentic, written with the same pen, by the same hand. Which leaves only two possibilities. Either someone spent eleven years climbing those stairs, writing as a dead man\u2026 or the logbook was right, and it was never the sea.",
+      "bg": "#10233f",
+      "accent": "#2ec4b6"
+    },
+    {
+      "id": "s5",
+      "emoji": "\ud83c\udf2b\ufe0f",
+      "label": "The Payoff",
+      "text": "Forty years of three boring lines. Eleven years of five impossible ones. And one sentence that has never been explained. If you stood in that lamp room tonight, alone, with the fog rolling in\u2026 would you write your own entry? Or would you leave the book closed?",
+      "bg": "#0d1b2a",
+      "accent": "#f4a226"
+    },
+    {
+      "id": "outro",
+      "emoji": "\u2728",
+      "label": "New Story Every Day",
+      "text": "If stories like this keep you up at night, subscribe \u2014 a new one every day. And watch the one on screen next: the town that appears on no map.",
+      "bg": "#10233f",
+      "accent": "#2ec4b6"
+    }
+  ]
+}

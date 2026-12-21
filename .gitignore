@@ -1,0 +1,20 @@
+# Generated video render cache
+**/build/
+
+# Rendered videos, audio, generated cards and preview images
+*.mp4
+*.m4v
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.aac
+*.flac
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif

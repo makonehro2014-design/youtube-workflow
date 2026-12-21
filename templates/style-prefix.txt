@@ -1,0 +1,34 @@
+STYLE PREFIX — paste at the start of every image/video generation prompt so all videos share one look.
+
+Channel style: 2D flat vector animation
+
+---
+IMAGE PROMPT PREFIX (paste first in every generation):
+
+2D flat vector animation, clean bold outlines, stylized simplified shapes, cinematic wide composition, dramatic moody lighting with warm amber key light and deep teal-blue shadows, high contrast, limited color palette of midnight blue, teal, amber and bone white, subtle film grain texture, no text, no watermark, 16:9
+
+---
+
+VIDEO/CLIP PROMPT SUFFIX (append after the scene description):
+
+slow subtle camera push-in, smooth limited animation style, gentle parallax between background and foreground layers, consistent frame rate, no style drift
+
+---
+
+STYLE RULES (keep identical across every scene in every video):
+
+- Same palette: midnight blue, teal, amber, bone white — no other dominant colors
+- Same line weight: thick uniform outlines on all subjects
+- Faces: minimal features (dot eyes, simple mouth), expressive poses instead of detailed expressions
+- Lighting: always night/dusk mood — warm light source in frame (lamp, moon, campfire, window)
+- Backgrounds: layered flat silhouettes for depth, sparse detail
+- Aspect ratio: 16:9
+- Attach the same character reference image to every generation of a recurring character
+- Use the same seed / style setting where the tool supports it
+- Motion: slow and deliberate; never fast or bouncy
+
+---
+
+THUMBNAIL PREFIX (separate look, but same palette):
+
+2D flat vector illustration, thick outlines, dramatic close-up of [SUBJECT] with a shocked or fearful expression, glowing amber light source, deep teal-blue darkness behind, high contrast, limited palette of midnight blue, teal, amber and bone white, no text, 16:9
